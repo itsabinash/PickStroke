@@ -1,0 +1,113 @@
+# FretPulse — 100 Bollywood Guitar Song Presets Database
+# Default Settings for All Presets:
+# - Mode: Speed Trainer
+# - Start BPM: 60
+# - Target BPM: [Listed below per song]
+# - Step Increment: +5 BPM
+# - Step Interval: 60s
+# - Strumming Enabled: true
+# - Category: Bollywood Songs
+
+# Format:
+# ID | Song Title | Movie/Album | Target BPM | Time Signature | Pattern ID | Pattern Name
+
+1 | Tum Hi Ho | Aashiqui 2 | 94 | 4/4 | 1 | Island Strum
+2 | Pani Da Rang | Vicky Donor | 88 | 4/4 | 1 | Island Strum
+3 | Channa Mereya | Ae Dil Hai Mushkil | 92 | 4/4 | 1 | Island Strum
+4 | Ilahi | Yeh Jawaani Hai Deewani | 132 | 4/4 | 1 | Island Strum
+5 | Kabira | Yeh Jawaani Hai Deewani | 86 | 4/4 | 1 | Island Strum
+6 | Tera Yaar Hoon Main | Sonu Ke Titu Ki Sweety | 96 | 4/4 | 1 | Island Strum
+7 | Raabta | Agent Vinod | 118 | 4/4 | 1 | Island Strum
+8 | Kesariya | Brahmastra | 94 | 4/4 | 1 | Island Strum
+9 | Shayad | Love Aaj Kal | 135 | 4/4 | 1 | Island Strum
+10 | Pehla Nasha | Jo Jeeta Wohi Sikandar | 92 | 4/4 | 1 | Island Strum
+11 | Gulabi Aankhen | The Train | 128 | 4/4 | 1 | Island Strum
+12 | Tujhe Dekha To | DDLJ | 110 | 4/4 | 1 | Island Strum
+13 | Kal Ho Naa Ho | Kal Ho Naa Ho | 90 | 4/4 | 1 | Island Strum
+14 | Give Me Some Sunshine | 3 Idiots | 115 | 4/4 | 1 | Island Strum
+15 | Khaabon Ke Parinday | Zindagi Na Milegi Dobara | 112 | 4/4 | 1 | Island Strum
+16 | Tu Tu Hai Wohi | Yeh Vaada Raha | 150 | 4/4 | 2 | Classic Pop / Rock
+17 | Aadat | Kalyug | 96 | 4/4 | 2 | Classic Pop / Rock
+18 | Woh Lamhe | Zeher | 98 | 4/4 | 2 | Classic Pop / Rock
+19 | Neele Neele Ambar Par | Kalaakaar | 122 | 4/4 | 2 | Classic Pop / Rock
+20 | Purani Jeans | Ali Haider | 126 | 4/4 | 2 | Classic Pop / Rock
+21 | Dooba Dooba | Silk Route | 118 | 4/4 | 2 | Classic Pop / Rock
+22 | Bheegi Bheegi | Gangster | 104 | 4/4 | 2 | Classic Pop / Rock
+23 | Kya Mujhe Pyaar Hai | Woh Lamhe | 124 | 4/4 | 2 | Classic Pop / Rock
+24 | Zara Sa | Jannat | 100 | 4/4 | 2 | Classic Pop / Rock
+25 | Tere Bin | Bas Ek Pal | 94 | 4/4 | 2 | Classic Pop / Rock
+26 | Sooraj Dooba Hain | Roy | 128 | 4/4 | 3 | Essential 8th-Note Groove
+27 | Badtameez Dil | Yeh Jawaani Hai Deewani | 136 | 4/4 | 3 | Essential 8th-Note Groove
+28 | Senorita | Zindagi Na Milegi Dobara | 124 | 4/4 | 3 | Essential 8th-Note Groove
+29 | Subhanallah | Yeh Jawaani Hai Deewani | 120 | 4/4 | 3 | Essential 8th-Note Groove
+30 | Matargashti | Tamasha | 130 | 4/4 | 3 | Essential 8th-Note Groove
+31 | Gallan Goodiyaan | Dil Dhadakne Do | 134 | 4/4 | 3 | Essential 8th-Note Groove
+32 | Ude Dil Befikre | Befikre | 125 | 4/4 | 3 | Essential 8th-Note Groove
+33 | Sadda Haq | Rockstar | 138 | 4/4 | 4 | Driving Rock
+34 | Socha Hai | Rock On!! | 132 | 4/4 | 4 | Driving Rock
+35 | Sinbad The Sailor | Rock On!! | 140 | 4/4 | 4 | Driving Rock
+36 | Rock On!! Title Track | Rock On!! | 142 | 4/4 | 4 | Driving Rock
+37 | Alvida | Life in a... Metro | 126 | 4/4 | 4 | Driving Rock
+38 | Zinda | Bhaag Milkha Bhaag | 135 | 4/4 | 4 | Driving Rock
+39 | Nadaan Parindey | Rockstar | 116 | 4/4 | 4 | Driving Rock
+40 | Tera Hone Laga Hoon | Ajab Prem Ki Ghazab Kahani | 116 | 4/4 | 5 | Percussive Chuck
+41 | Tu Jaane Na | Ajab Prem Ki Ghazab Kahani | 108 | 4/4 | 5 | Percussive Chuck
+42 | Pee Loon | Once Upon a Time in Mumbaai | 104 | 4/4 | 5 | Percussive Chuck
+43 | Lat Lag Gayee | Race 2 | 126 | 4/4 | 5 | Percussive Chuck
+44 | Balam Pichkari | Yeh Jawaani Hai Deewani | 128 | 4/4 | 5 | Percussive Chuck
+45 | Nashe Si Chadh Gayi | Befikre | 122 | 4/4 | 5 | Percussive Chuck
+46 | Dilliwaali Girlfriend | Yeh Jawaani Hai Deewani | 132 | 4/4 | 5 | Percussive Chuck
+47 | Zoobi Doobi | 3 Idiots | 120 | 4/4 | 5 | Percussive Chuck
+48 | Papa Kehte Hain | Qayamat Se Qayamat Tak | 124 | 4/4 | 6 | Country Boom-Chicka
+49 | Roop Tera Mastana | Aradhana | 116 | 4/4 | 6 | Country Boom-Chicka
+50 | Chura Liya Hai Tumne | Yaadon Ki Baaraat | 112 | 4/4 | 6 | Country Boom-Chicka
+51 | Yeh Shaam Mastani | Kati Patang | 106 | 4/4 | 6 | Country Boom-Chicka
+52 | Mere Sapnon Ki Rani | Aradhana | 128 | 4/4 | 6 | Country Boom-Chicka
+53 | O Mere Dil Ke Chain | Mere Jeevan Saathi | 104 | 4/4 | 6 | Country Boom-Chicka
+54 | Dil Chahta Hai | Dil Chahta Hai | 124 | 4/4 | 7 | Reggae / Funk Off-Beat
+55 | Koi Kahe Kehta Rahe | Dil Chahta Hai | 130 | 4/4 | 7 | Reggae / Funk Off-Beat
+56 | Aankhon Mein Teri | Om Shanti Om | 114 | 4/4 | 7 | Reggae / Funk Off-Beat
+57 | Jaane Kyun | Dostana | 122 | 4/4 | 7 | Reggae / Funk Off-Beat
+58 | Dum Maro Dum | Hare Rama Hare Krishna | 128 | 4/4 | 8 | All Downstrokes
+59 | Bachna Ae Haseeno | Hum Kisise Kum Naheen | 134 | 4/4 | 8 | All Downstrokes
+60 | Mehbooba Mehbooba | Sholay | 132 | 4/4 | 8 | All Downstrokes
+61 | Dard-e-Disco | Om Shanti Om | 136 | 4/4 | 8 | All Downstrokes
+62 | Om Shanti Om (Meri Umar Ke Naujawano) | Karz | 138 | 4/4 | 8 | All Downstrokes
+63 | Agar Tum Saath Ho | Tamasha | 76 | 4/4 | 9 | Slow Ballad (16th Feel)
+64 | Tujhe Kitna Chahne Lage | Kabir Singh | 74 | 4/4 | 9 | Slow Ballad (16th Feel)
+65 | Hawayein | Jab Harry Met Sejal | 82 | 4/4 | 9 | Slow Ballad (16th Feel)
+66 | Ae Dil Hai Mushkil | Ae Dil Hai Mushkil | 78 | 4/4 | 9 | Slow Ballad (16th Feel)
+67 | Samjhawan | Humpty Sharma Ki Dulhania | 80 | 4/4 | 9 | Slow Ballad (16th Feel)
+68 | Kaise Hua | Kabir Singh | 78 | 4/4 | 9 | Slow Ballad (16th Feel)
+69 | Phir Le Aya Dil | Barfi! | 72 | 4/4 | 9 | Slow Ballad (16th Feel)
+70 | Muskurane | CityLights | 84 | 4/4 | 9 | Slow Ballad (16th Feel)
+71 | Tum Se Hi | Jab We Met | 96 | 4/4 | 10 | Bollywood 16th Pop Groove
+72 | Tera Ban Jaunga | Kabir Singh | 92 | 4/4 | 10 | Bollywood 16th Pop Groove
+73 | Raataan Lambiyan | Shershaah | 98 | 4/4 | 10 | Bollywood 16th Pop Groove
+74 | Apna Bana Le | Bhediya | 94 | 4/4 | 10 | Bollywood 16th Pop Groove
+75 | O Maahi | Dunki | 90 | 4/4 | 10 | Bollywood 16th Pop Groove
+76 | Khairiyat | Chhichhore | 88 | 4/4 | 10 | Bollywood 16th Pop Groove
+77 | Ranjha | Shershaah | 86 | 4/4 | 11 | 16th Syncopated Acoustic Strum
+78 | Ve Kamleya | Rocky Aur Rani Kii Prem Kahaani | 84 | 4/4 | 11 | 16th Syncopated Acoustic Strum
+79 | Zaalima | Raees | 92 | 4/4 | 11 | 16th Syncopated Acoustic Strum
+80 | Gerua | Dilwale | 88 | 4/4 | 11 | 16th Syncopated Acoustic Strum
+81 | Masakali | Delhi-6 | 112 | 4/4 | 12 | 16th Driving Folk-Rock Strum
+82 | Patakha Guddi | Highway | 118 | 4/4 | 12 | 16th Driving Folk-Rock Strum
+83 | Katiya Karoon | Rockstar | 122 | 4/4 | 12 | 16th Driving Folk-Rock Strum
+84 | Ainvayi Ainvayi | Band Baaja Baaraat | 126 | 4/4 | 12 | 16th Driving Folk-Rock Strum
+85 | Ek Pyar Ka Nagma Hai | Shor | 96 | 3/4 | 13 | 3/4 Waltz Strum
+86 | Lag Jaa Gale | Woh Kaun Thi? | 88 | 3/4 | 13 | 3/4 Waltz Strum
+87 | Kisi Ki Muskurahaton Pe | Anari | 108 | 3/4 | 13 | 3/4 Waltz Strum
+88 | Ajeeb Dastan Hai Yeh | Dil Apna Aur Preet Parai | 102 | 3/4 | 13 | 3/4 Waltz Strum
+89 | Main Koi Aisa Geet Gaoon | Yes Boss | 114 | 3/4 | 13 | 3/4 Waltz Strum
+90 | Phir Mohabbat | Murder 2 | 76 | 6/8 | 14 | 6/8 Rolling Ballad
+91 | Iktara | Wake Up Sid | 84 | 6/8 | 14 | 6/8 Rolling Ballad
+92 | Tu Hi Haqeeqat | Tum Mile | 80 | 6/8 | 14 | 6/8 Rolling Ballad
+93 | Pehli Nazar Mein | Race | 82 | 6/8 | 14 | 6/8 Rolling Ballad
+94 | Dil Ibadat | Tum Mile | 78 | 6/8 | 14 | 6/8 Rolling Ballad
+95 | Kun Faya Kun | Rockstar | 90 | 4/4 | 15 | Keherwa Bhajan / Qawwali Groove
+96 | Bhar Do Jholi Meri | Bajrangi Bhaijaan | 94 | 4/4 | 15 | Keherwa Bhajan / Qawwali Groove
+97 | Hoshwalon Ko Khabar Kya | Sarfarosh | 86 | 3/4 | 16 | Dadra Classical / Ghazal Strum
+98 | Chupke Chupke Raat Din | Nikaah | 82 | 3/4 | 16 | Dadra Classical / Ghazal Strum
+99 | Albela Sajan | Hum Dil De Chuke Sanam | 104 | 7/8 | 17 | Rupak Taal 7/8 Groove
+100 | Mitwa | Kabhi Alvida Naa Kehna | 112 | 10/8 | 18 | Jhaptaal 10/8 Groove

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "packId": "hi_in",
+      "title": "Hindi & Bollywood Classics",
+      "language": "hi",
+      "version": 1,
+      "schemaVersion": 1,
+      "assetPath": "assets/data/packs/hi_in.json",
+      "regionTags": ["hi", "in", "bollywood"],
+      "isBundled": true
+    },
+    {
+      "packId": "en_global",
+      "title": "English Acoustic & Rock Essentials",
+      "language": "en",
+      "version": 1,
+      "schemaVersion": 1,
+      "assetPath": "assets/data/packs/en_global.json",
+      "regionTags": ["en", "global"],
+      "isBundled": true
+    }
+  ]
+}

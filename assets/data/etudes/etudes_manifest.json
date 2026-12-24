@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "etudes": [
+    {
+      "id": "c_major_odyssey",
+      "title": "The Odyssey Etude",
+      "key": "C",
+      "scaleType": "major",
+      "assetPath": "assets/data/etudes/c_major_odyssey.json",
+      "version": 1,
+      "isBundled": true
+    }
+  ]
+}

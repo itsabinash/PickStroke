@@ -1,0 +1,2068 @@
+{
+  "packId": "hi_in",
+  "schemaVersion": 1,
+  "version": 1,
+  "language": "hi",
+  "songs": [
+    {
+      "id": "hi_001",
+      "title": "Tum Hi Ho",
+      "source": "Aashiqui 2",
+      "artist": null,
+      "targetBpm": 94,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_002",
+      "title": "Pani Da Rang",
+      "source": "Vicky Donor",
+      "artist": null,
+      "targetBpm": 88,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_003",
+      "title": "Channa Mereya",
+      "source": "Ae Dil Hai Mushkil",
+      "artist": null,
+      "targetBpm": 92,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_004",
+      "title": "Ilahi",
+      "source": "Yeh Jawaani Hai Deewani",
+      "artist": null,
+      "targetBpm": 132,
+      "halfTimeBpm": 66,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_005",
+      "title": "Kabira",
+      "source": "Yeh Jawaani Hai Deewani",
+      "artist": null,
+      "targetBpm": 86,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_006",
+      "title": "Tera Yaar Hoon Main",
+      "source": "Sonu Ke Titu Ki Sweety",
+      "artist": null,
+      "targetBpm": 96,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_007",
+      "title": "Raabta",
+      "source": "Agent Vinod",
+      "artist": null,
+      "targetBpm": 118,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_008",
+      "title": "Kesariya",
+      "source": "Brahmastra",
+      "artist": null,
+      "targetBpm": 94,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_009",
+      "title": "Shayad",
+      "source": "Love Aaj Kal",
+      "artist": null,
+      "targetBpm": 135,
+      "halfTimeBpm": 68,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_010",
+      "title": "Pehla Nasha",
+      "source": "Jo Jeeta Wohi Sikandar",
+      "artist": null,
+      "targetBpm": 152,
+      "halfTimeBpm": 76,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "verified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_011",
+      "title": "Gulabi Aankhen",
+      "source": "The Train",
+      "artist": null,
+      "targetBpm": 110,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "verified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_012",
+      "title": "Tujhe Dekha To",
+      "source": "DDLJ",
+      "artist": null,
+      "targetBpm": 110,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_013",
+      "title": "Kal Ho Naa Ho",
+      "source": "Kal Ho Naa Ho",
+      "artist": null,
+      "targetBpm": 90,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_014",
+      "title": "Give Me Some Sunshine",
+      "source": "3 Idiots",
+      "artist": null,
+      "targetBpm": 115,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_015",
+      "title": "Khaabon Ke Parinday",
+      "source": "Zindagi Na Milegi Dobara",
+      "artist": null,
+      "targetBpm": 112,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_016",
+      "title": "Tu Tu Hai Wohi",
+      "source": "Yeh Vaada Raha",
+      "artist": null,
+      "targetBpm": 150,
+      "halfTimeBpm": 75,
+      "timeSignature": "4/4",
+      "patternId": "builtin_classic_pop_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_017",
+      "title": "Aadat",
+      "source": "Kalyug",
+      "artist": null,
+      "targetBpm": 96,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_classic_pop_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_018",
+      "title": "Woh Lamhe",
+      "source": "Zeher",
+      "artist": null,
+      "targetBpm": 98,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_classic_pop_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_019",
+      "title": "Neele Neele Ambar Par",
+      "source": "Kalaakaar",
+      "artist": null,
+      "targetBpm": 122,
+      "halfTimeBpm": 61,
+      "timeSignature": "4/4",
+      "patternId": "builtin_classic_pop_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_020",
+      "title": "Purani Jeans",
+      "source": "Ali Haider",
+      "artist": null,
+      "targetBpm": 126,
+      "halfTimeBpm": 63,
+      "timeSignature": "4/4",
+      "patternId": "builtin_classic_pop_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_021",
+      "title": "Dooba Dooba",
+      "source": "Silk Route",
+      "artist": null,
+      "targetBpm": 118,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_classic_pop_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_022",
+      "title": "Bheegi Bheegi",
+      "source": "Gangster",
+      "artist": null,
+      "targetBpm": 104,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_classic_pop_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_023",
+      "title": "Kya Mujhe Pyaar Hai",
+      "source": "Woh Lamhe",
+      "artist": null,
+      "targetBpm": 124,
+      "halfTimeBpm": 62,
+      "timeSignature": "4/4",
+      "patternId": "builtin_classic_pop_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_024",
+      "title": "Zara Sa",
+      "source": "Jannat",
+      "artist": null,
+      "targetBpm": 100,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_classic_pop_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_025",
+      "title": "Tere Bin",
+      "source": "Bas Ek Pal",
+      "artist": null,
+      "targetBpm": 94,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_classic_pop_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_026",
+      "title": "Sooraj Dooba Hain",
+      "source": "Roy",
+      "artist": null,
+      "targetBpm": 128,
+      "halfTimeBpm": 64,
+      "timeSignature": "4/4",
+      "patternId": "builtin_essential_8th",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_027",
+      "title": "Badtameez Dil",
+      "source": "Yeh Jawaani Hai Deewani",
+      "artist": null,
+      "targetBpm": 136,
+      "halfTimeBpm": 68,
+      "timeSignature": "4/4",
+      "patternId": "builtin_essential_8th",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_028",
+      "title": "Senorita",
+      "source": "Zindagi Na Milegi Dobara",
+      "artist": null,
+      "targetBpm": 124,
+      "halfTimeBpm": 62,
+      "timeSignature": "4/4",
+      "patternId": "builtin_essential_8th",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_029",
+      "title": "Subhanallah",
+      "source": "Yeh Jawaani Hai Deewani",
+      "artist": null,
+      "targetBpm": 120,
+      "halfTimeBpm": 60,
+      "timeSignature": "4/4",
+      "patternId": "builtin_essential_8th",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_030",
+      "title": "Matargashti",
+      "source": "Tamasha",
+      "artist": null,
+      "targetBpm": 130,
+      "halfTimeBpm": 65,
+      "timeSignature": "4/4",
+      "patternId": "builtin_essential_8th",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_031",
+      "title": "Gallan Goodiyaan",
+      "source": "Dil Dhadakne Do",
+      "artist": null,
+      "targetBpm": 134,
+      "halfTimeBpm": 67,
+      "timeSignature": "4/4",
+      "patternId": "builtin_essential_8th",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_032",
+      "title": "Ude Dil Befikre",
+      "source": "Befikre",
+      "artist": null,
+      "targetBpm": 125,
+      "halfTimeBpm": 62,
+      "timeSignature": "4/4",
+      "patternId": "builtin_essential_8th",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_033",
+      "title": "Sadda Haq",
+      "source": "Rockstar",
+      "artist": null,
+      "targetBpm": 138,
+      "halfTimeBpm": 69,
+      "timeSignature": "4/4",
+      "patternId": "builtin_driving_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_034",
+      "title": "Socha Hai",
+      "source": "Rock On!!",
+      "artist": null,
+      "targetBpm": 132,
+      "halfTimeBpm": 66,
+      "timeSignature": "4/4",
+      "patternId": "builtin_driving_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_035",
+      "title": "Sinbad The Sailor",
+      "source": "Rock On!!",
+      "artist": null,
+      "targetBpm": 140,
+      "halfTimeBpm": 70,
+      "timeSignature": "4/4",
+      "patternId": "builtin_driving_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_036",
+      "title": "Rock On!! Title Track",
+      "source": "Rock On!!",
+      "artist": null,
+      "targetBpm": 142,
+      "halfTimeBpm": 71,
+      "timeSignature": "4/4",
+      "patternId": "builtin_driving_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_037",
+      "title": "Alvida",
+      "source": "Life in a... Metro",
+      "artist": null,
+      "targetBpm": 126,
+      "halfTimeBpm": 63,
+      "timeSignature": "4/4",
+      "patternId": "builtin_driving_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_038",
+      "title": "Zinda",
+      "source": "Bhaag Milkha Bhaag",
+      "artist": null,
+      "targetBpm": 135,
+      "halfTimeBpm": 68,
+      "timeSignature": "4/4",
+      "patternId": "builtin_driving_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_039",
+      "title": "Nadaan Parindey",
+      "source": "Rockstar",
+      "artist": null,
+      "targetBpm": 116,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_driving_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_040",
+      "title": "Tera Hone Laga Hoon",
+      "source": "Ajab Prem Ki Ghazab Kahani",
+      "artist": null,
+      "targetBpm": 116,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_percussive_chuck",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_041",
+      "title": "Tu Jaane Na",
+      "source": "Ajab Prem Ki Ghazab Kahani",
+      "artist": null,
+      "targetBpm": 108,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_percussive_chuck",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_042",
+      "title": "Pee Loon",
+      "source": "Once Upon a Time in Mumbaai",
+      "artist": null,
+      "targetBpm": 104,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_percussive_chuck",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_043",
+      "title": "Lat Lag Gayee",
+      "source": "Race 2",
+      "artist": null,
+      "targetBpm": 126,
+      "halfTimeBpm": 63,
+      "timeSignature": "4/4",
+      "patternId": "builtin_percussive_chuck",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_044",
+      "title": "Balam Pichkari",
+      "source": "Yeh Jawaani Hai Deewani",
+      "artist": null,
+      "targetBpm": 128,
+      "halfTimeBpm": 64,
+      "timeSignature": "4/4",
+      "patternId": "builtin_percussive_chuck",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_045",
+      "title": "Nashe Si Chadh Gayi",
+      "source": "Befikre",
+      "artist": null,
+      "targetBpm": 122,
+      "halfTimeBpm": 61,
+      "timeSignature": "4/4",
+      "patternId": "builtin_percussive_chuck",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_046",
+      "title": "Dilliwaali Girlfriend",
+      "source": "Yeh Jawaani Hai Deewani",
+      "artist": null,
+      "targetBpm": 132,
+      "halfTimeBpm": 66,
+      "timeSignature": "4/4",
+      "patternId": "builtin_percussive_chuck",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_047",
+      "title": "Zoobi Doobi",
+      "source": "3 Idiots",
+      "artist": null,
+      "targetBpm": 120,
+      "halfTimeBpm": 60,
+      "timeSignature": "4/4",
+      "patternId": "builtin_percussive_chuck",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_048",
+      "title": "Papa Kehte Hain",
+      "source": "Qayamat Se Qayamat Tak",
+      "artist": null,
+      "targetBpm": 124,
+      "halfTimeBpm": 62,
+      "timeSignature": "4/4",
+      "patternId": "builtin_country_boom_chicka",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_049",
+      "title": "Roop Tera Mastana",
+      "source": "Aradhana",
+      "artist": null,
+      "targetBpm": 116,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_country_boom_chicka",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_050",
+      "title": "Chura Liya Hai Tumne",
+      "source": "Yaadon Ki Baaraat",
+      "artist": null,
+      "targetBpm": 112,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_classic_pop_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "verified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_051",
+      "title": "Yeh Shaam Mastani",
+      "source": "Kati Patang",
+      "artist": null,
+      "targetBpm": 106,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_country_boom_chicka",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_052",
+      "title": "Mere Sapnon Ki Rani",
+      "source": "Aradhana",
+      "artist": null,
+      "targetBpm": 128,
+      "halfTimeBpm": 64,
+      "timeSignature": "4/4",
+      "patternId": "builtin_country_boom_chicka",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_053",
+      "title": "O Mere Dil Ke Chain",
+      "source": "Mere Jeevan Saathi",
+      "artist": null,
+      "targetBpm": 104,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_country_boom_chicka",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_054",
+      "title": "Dil Chahta Hai",
+      "source": "Dil Chahta Hai",
+      "artist": null,
+      "targetBpm": 124,
+      "halfTimeBpm": 62,
+      "timeSignature": "4/4",
+      "patternId": "builtin_reggae_offbeat",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_055",
+      "title": "Koi Kahe Kehta Rahe",
+      "source": "Dil Chahta Hai",
+      "artist": null,
+      "targetBpm": 130,
+      "halfTimeBpm": 65,
+      "timeSignature": "4/4",
+      "patternId": "builtin_reggae_offbeat",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_056",
+      "title": "Aankhon Mein Teri",
+      "source": "Om Shanti Om",
+      "artist": null,
+      "targetBpm": 114,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_reggae_offbeat",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_057",
+      "title": "Jaane Kyun",
+      "source": "Dostana",
+      "artist": null,
+      "targetBpm": 122,
+      "halfTimeBpm": 61,
+      "timeSignature": "4/4",
+      "patternId": "builtin_reggae_offbeat",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_058",
+      "title": "Dum Maro Dum",
+      "source": "Hare Rama Hare Krishna",
+      "artist": null,
+      "targetBpm": 128,
+      "halfTimeBpm": 64,
+      "timeSignature": "4/4",
+      "patternId": "builtin_driving_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "verified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_059",
+      "title": "Bachna Ae Haseeno",
+      "source": "Hum Kisise Kum Naheen",
+      "artist": null,
+      "targetBpm": 134,
+      "halfTimeBpm": 67,
+      "timeSignature": "4/4",
+      "patternId": "builtin_funk_scratch_16",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "verified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_060",
+      "title": "Mehbooba Mehbooba",
+      "source": "Sholay",
+      "artist": null,
+      "targetBpm": 132,
+      "halfTimeBpm": 66,
+      "timeSignature": "4/4",
+      "patternId": "builtin_driving_rock",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "verified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_061",
+      "title": "Dard-e-Disco",
+      "source": "Om Shanti Om",
+      "artist": null,
+      "targetBpm": 136,
+      "halfTimeBpm": 68,
+      "timeSignature": "4/4",
+      "patternId": "builtin_essential_8th",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "verified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_062",
+      "title": "Om Shanti Om (Meri Umar Ke Naujawano)",
+      "source": "Karz",
+      "artist": null,
+      "targetBpm": 138,
+      "halfTimeBpm": 69,
+      "timeSignature": "4/4",
+      "patternId": "builtin_essential_8th",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "verified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_063",
+      "title": "Agar Tum Saath Ho",
+      "source": "Tamasha",
+      "artist": null,
+      "targetBpm": 76,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_slow_ballad_16",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_064",
+      "title": "Tujhe Kitna Chahne Lage",
+      "source": "Kabir Singh",
+      "artist": null,
+      "targetBpm": 74,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_slow_ballad_16",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_065",
+      "title": "Hawayein",
+      "source": "Jab Harry Met Sejal",
+      "artist": null,
+      "targetBpm": 82,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_slow_ballad_16",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_066",
+      "title": "Ae Dil Hai Mushkil",
+      "source": "Ae Dil Hai Mushkil",
+      "artist": null,
+      "targetBpm": 78,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_slow_ballad_16",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_067",
+      "title": "Samjhawan",
+      "source": "Humpty Sharma Ki Dulhania",
+      "artist": null,
+      "targetBpm": 80,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_slow_ballad_16",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_068",
+      "title": "Kaise Hua",
+      "source": "Kabir Singh",
+      "artist": null,
+      "targetBpm": 78,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_slow_ballad_16",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_069",
+      "title": "Phir Le Aya Dil",
+      "source": "Barfi!",
+      "artist": null,
+      "targetBpm": 72,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_slow_ballad_16",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_070",
+      "title": "Muskurane",
+      "source": "CityLights",
+      "artist": null,
+      "targetBpm": 84,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_slow_ballad_16",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_071",
+      "title": "Tum Se Hi",
+      "source": "Jab We Met",
+      "artist": null,
+      "targetBpm": 96,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_a",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_072",
+      "title": "Tera Ban Jaunga",
+      "source": "Kabir Singh",
+      "artist": null,
+      "targetBpm": 92,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_a",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_073",
+      "title": "Raataan Lambiyan",
+      "source": "Shershaah",
+      "artist": null,
+      "targetBpm": 98,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_a",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_074",
+      "title": "Apna Bana Le",
+      "source": "Bhediya",
+      "artist": null,
+      "targetBpm": 94,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_a",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_075",
+      "title": "O Maahi",
+      "source": "Dunki",
+      "artist": null,
+      "targetBpm": 90,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_a",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_076",
+      "title": "Khairiyat",
+      "source": "Chhichhore",
+      "artist": null,
+      "targetBpm": 88,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_a",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_077",
+      "title": "Ranjha",
+      "source": "Shershaah",
+      "artist": null,
+      "targetBpm": 86,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_b",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_078",
+      "title": "Ve Kamleya",
+      "source": "Rocky Aur Rani Kii Prem Kahaani",
+      "artist": null,
+      "targetBpm": 84,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_b",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_079",
+      "title": "Zaalima",
+      "source": "Raees",
+      "artist": null,
+      "targetBpm": 92,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_b",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_080",
+      "title": "Gerua",
+      "source": "Dilwale",
+      "artist": null,
+      "targetBpm": 88,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_b",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_081",
+      "title": "Masakali",
+      "source": "Delhi-6",
+      "artist": null,
+      "targetBpm": 112,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_c",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_082",
+      "title": "Patakha Guddi",
+      "source": "Highway",
+      "artist": null,
+      "targetBpm": 118,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_c",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_083",
+      "title": "Katiya Karoon",
+      "source": "Rockstar",
+      "artist": null,
+      "targetBpm": 122,
+      "halfTimeBpm": 61,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_c",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_084",
+      "title": "Ainvayi Ainvayi",
+      "source": "Band Baaja Baaraat",
+      "artist": null,
+      "targetBpm": 126,
+      "halfTimeBpm": 63,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_c",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_085",
+      "title": "Ek Pyar Ka Nagma Hai",
+      "source": "Shor",
+      "artist": null,
+      "targetBpm": 96,
+      "halfTimeBpm": null,
+      "timeSignature": "3/4",
+      "patternId": "builtin_waltz_34",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_086",
+      "title": "Lag Jaa Gale",
+      "source": "Woh Kaun Thi?",
+      "artist": null,
+      "targetBpm": 88,
+      "halfTimeBpm": null,
+      "timeSignature": "3/4",
+      "patternId": "builtin_waltz_34",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_087",
+      "title": "Kisi Ki Muskurahaton Pe",
+      "source": "Anari",
+      "artist": null,
+      "targetBpm": 108,
+      "halfTimeBpm": null,
+      "timeSignature": "3/4",
+      "patternId": "builtin_waltz_34",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_088",
+      "title": "Ajeeb Dastan Hai Yeh",
+      "source": "Dil Apna Aur Preet Parai",
+      "artist": null,
+      "targetBpm": 102,
+      "halfTimeBpm": null,
+      "timeSignature": "3/4",
+      "patternId": "builtin_waltz_34",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_089",
+      "title": "Main Koi Aisa Geet Gaoon",
+      "source": "Yes Boss",
+      "artist": null,
+      "targetBpm": 114,
+      "halfTimeBpm": null,
+      "timeSignature": "3/4",
+      "patternId": "builtin_waltz_34",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_090",
+      "title": "Phir Mohabbat",
+      "source": "Murder 2",
+      "artist": null,
+      "targetBpm": 76,
+      "halfTimeBpm": null,
+      "timeSignature": "6/8",
+      "patternId": "builtin_rolling_ballad_68",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_091",
+      "title": "Iktara",
+      "source": "Wake Up Sid",
+      "artist": null,
+      "targetBpm": 84,
+      "halfTimeBpm": null,
+      "timeSignature": "6/8",
+      "patternId": "builtin_rolling_ballad_68",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_092",
+      "title": "Tu Hi Haqeeqat",
+      "source": "Tum Mile",
+      "artist": null,
+      "targetBpm": 80,
+      "halfTimeBpm": null,
+      "timeSignature": "6/8",
+      "patternId": "builtin_rolling_ballad_68",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_093",
+      "title": "Pehli Nazar Mein",
+      "source": "Race",
+      "artist": null,
+      "targetBpm": 82,
+      "halfTimeBpm": null,
+      "timeSignature": "6/8",
+      "patternId": "builtin_rolling_ballad_68",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_094",
+      "title": "Dil Ibadat",
+      "source": "Tum Mile",
+      "artist": null,
+      "targetBpm": 78,
+      "halfTimeBpm": null,
+      "timeSignature": "6/8",
+      "patternId": "builtin_rolling_ballad_68",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_095",
+      "title": "Kun Faya Kun",
+      "source": "Rockstar",
+      "artist": null,
+      "targetBpm": 90,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_keherwa_44",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_096",
+      "title": "Bhar Do Jholi Meri",
+      "source": "Bajrangi Bhaijaan",
+      "artist": null,
+      "targetBpm": 94,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_keherwa_44",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_097",
+      "title": "Hoshwalon Ko Khabar Kya",
+      "source": "Sarfarosh",
+      "artist": null,
+      "targetBpm": 94,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_slow_ballad_16",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "verified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_098",
+      "title": "Chupke Chupke Raat Din",
+      "source": "Nikaah",
+      "artist": null,
+      "targetBpm": 82,
+      "halfTimeBpm": null,
+      "timeSignature": "3/4",
+      "patternId": "builtin_dadra_34",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_099",
+      "title": "Albela Sajan",
+      "source": "Hum Dil De Chuke Sanam",
+      "artist": null,
+      "targetBpm": 104,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_keherwa_44",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "verified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_100",
+      "title": "Mitwa",
+      "source": "Kabhi Alvida Naa Kehna",
+      "artist": null,
+      "targetBpm": 107,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_c",
+      "sectionHint": null,
+      "difficulty": null,
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "verified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_101",
+      "title": "Dama Dam Mast Kalandar",
+      "source": "Traditional / Sufi",
+      "artist": null,
+      "targetBpm": 132,
+      "halfTimeBpm": 66,
+      "timeSignature": "4/4",
+      "patternId": "builtin_qawwali_fast_keherwa",
+      "sectionHint": "Main Qawwali Groove",
+      "difficulty": "intermediate",
+      "regionTags": [
+        "hi",
+        "in",
+        "sufi"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_102",
+      "title": "Khoon Chala",
+      "source": "Rang De Basanti",
+      "artist": "Mohit Chauhan",
+      "targetBpm": 122,
+      "halfTimeBpm": 61,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_c",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "intermediate",
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "hi_103",
+      "title": "Khamoshiyan",
+      "source": "Khamoshiyan",
+      "artist": "Arijit Singh",
+      "targetBpm": 74,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_slow_ballad_16",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "hi",
+        "in",
+        "bollywood"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    }
+  ]
+}

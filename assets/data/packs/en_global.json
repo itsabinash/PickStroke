@@ -1,0 +1,882 @@
+{
+  "packId": "en_global",
+  "schemaVersion": 1,
+  "version": 1,
+  "language": "en",
+  "songs": [
+    {
+      "id": "en_001",
+      "title": "Riptide",
+      "source": "Dream Your Life Away",
+      "artist": "Vance Joy",
+      "targetBpm": 102,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_002",
+      "title": "I'm Yours",
+      "source": "We Sing. We Dance. We Steal Things.",
+      "artist": "Jason Mraz",
+      "targetBpm": 76,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_003",
+      "title": "Somewhere Over the Rainbow",
+      "source": "Facing Future",
+      "artist": "Israel Kamakawiwo'ole",
+      "targetBpm": 85,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": "Main Groove",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_004",
+      "title": "Stand By Me",
+      "source": "Don't Play That Song!",
+      "artist": "Ben E. King",
+      "targetBpm": 118,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": "Main Groove",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_005",
+      "title": "Hey, Soul Sister",
+      "source": "Save Me, San Francisco",
+      "artist": "Train",
+      "targetBpm": 97,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_island_strum",
+      "sectionHint": "Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_006",
+      "title": "Brown Eyed Girl",
+      "source": "Blowin' Your Mind!",
+      "artist": "Van Morrison",
+      "targetBpm": 148,
+      "halfTimeBpm": 74,
+      "timeSignature": "4/4",
+      "patternId": "builtin_classic_pop_rock",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_007",
+      "title": "Knockin' on Heaven's Door",
+      "source": "Pat Garrett & Billy the Kid",
+      "artist": "Bob Dylan",
+      "targetBpm": 69,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_classic_pop_rock",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_008",
+      "title": "Let It Be",
+      "source": "Let It Be",
+      "artist": "The Beatles",
+      "targetBpm": 72,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_classic_pop_rock",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_009",
+      "title": "Wonderwall",
+      "source": "(What's the Story) Morning Glory?",
+      "artist": "Oasis",
+      "targetBpm": 87,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_c",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "intermediate",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_010",
+      "title": "Wish You Were Here",
+      "source": "Wish You Were Here",
+      "artist": "Pink Floyd",
+      "targetBpm": 62,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_classic_pop_rock",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_011",
+      "title": "Take Me Home, Country Roads",
+      "source": "Poems, Prayers & Promises",
+      "artist": "John Denver",
+      "targetBpm": 82,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_essential_8th",
+      "sectionHint": "Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_012",
+      "title": "Sweet Home Alabama",
+      "source": "Second Helping",
+      "artist": "Lynyrd Skynyrd",
+      "targetBpm": 98,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_essential_8th",
+      "sectionHint": "Main Groove",
+      "difficulty": "intermediate",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_013",
+      "title": "Counting Stars",
+      "source": "Native",
+      "artist": "OneRepublic",
+      "targetBpm": 122,
+      "halfTimeBpm": 61,
+      "timeSignature": "4/4",
+      "patternId": "builtin_essential_8th",
+      "sectionHint": "Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_014",
+      "title": "Viva La Vida",
+      "source": "Viva la Vida",
+      "artist": "Coldplay",
+      "targetBpm": 138,
+      "halfTimeBpm": 69,
+      "timeSignature": "4/4",
+      "patternId": "builtin_driving_rock",
+      "sectionHint": "Main Groove",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_015",
+      "title": "Boulevard of Broken Dreams",
+      "source": "American Idiot",
+      "artist": "Green Day",
+      "targetBpm": 84,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_driving_rock",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_016",
+      "title": "Zombie",
+      "source": "No Need to Argue",
+      "artist": "The Cranberries",
+      "targetBpm": 84,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_driving_rock",
+      "sectionHint": "Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_017",
+      "title": "Good Riddance (Time of Your Life)",
+      "source": "Nimrod",
+      "artist": "Green Day",
+      "targetBpm": 95,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_driving_rock",
+      "sectionHint": "Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_018",
+      "title": "Shape of You",
+      "source": "÷ (Divide)",
+      "artist": "Ed Sheeran",
+      "targetBpm": 96,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_percussive_chuck",
+      "sectionHint": "Main Loop",
+      "difficulty": "intermediate",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_019",
+      "title": "Castle on the Hill",
+      "source": "÷ (Divide)",
+      "artist": "Ed Sheeran",
+      "targetBpm": 135,
+      "halfTimeBpm": 68,
+      "timeSignature": "4/4",
+      "patternId": "builtin_percussive_chuck",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "intermediate",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_020",
+      "title": "Treasure",
+      "source": "Unorthodox Jukebox",
+      "artist": "Bruno Mars",
+      "targetBpm": 116,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_percussive_chuck",
+      "sectionHint": "Groove",
+      "difficulty": "intermediate",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_021",
+      "title": "Folsom Prison Blues",
+      "source": "At Folsom Prison",
+      "artist": "Johnny Cash",
+      "targetBpm": 102,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_country_boom_chicka",
+      "sectionHint": "Verse",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_022",
+      "title": "Jolene",
+      "source": "Jolene",
+      "artist": "Dolly Parton",
+      "targetBpm": 111,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_country_boom_chicka",
+      "sectionHint": "Chorus",
+      "difficulty": "intermediate",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_023",
+      "title": "Wagon Wheel",
+      "source": "True Believers",
+      "artist": "Darius Rucker",
+      "targetBpm": 148,
+      "halfTimeBpm": 74,
+      "timeSignature": "4/4",
+      "patternId": "builtin_country_boom_chicka",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_024",
+      "title": "Three Little Birds",
+      "source": "Exodus",
+      "artist": "Bob Marley & The Wailers",
+      "targetBpm": 74,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_reggae_offbeat",
+      "sectionHint": "Skank Groove",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_025",
+      "title": "One Love",
+      "source": "Exodus",
+      "artist": "Bob Marley & The Wailers",
+      "targetBpm": 76,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_reggae_offbeat",
+      "sectionHint": "Skank Groove",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_026",
+      "title": "No Woman, No Cry",
+      "source": "Live!",
+      "artist": "Bob Marley & The Wailers",
+      "targetBpm": 78,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_reggae_offbeat",
+      "sectionHint": "Off-Beat Groove",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_027",
+      "title": "Horse with No Name",
+      "source": "America",
+      "artist": "America",
+      "targetBpm": 123,
+      "halfTimeBpm": 62,
+      "timeSignature": "4/4",
+      "patternId": "builtin_all_downstrokes_16",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_028",
+      "title": "Blitzkrieg Bop",
+      "source": "Ramones",
+      "artist": "Ramones",
+      "targetBpm": 176,
+      "halfTimeBpm": 88,
+      "timeSignature": "4/4",
+      "patternId": "builtin_all_downstrokes_16",
+      "sectionHint": "Main Riff",
+      "difficulty": "intermediate",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_029",
+      "title": "All of Me",
+      "source": "Love in the Future",
+      "artist": "John Legend",
+      "targetBpm": 60,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_slow_ballad_16",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_030",
+      "title": "Someone Like You",
+      "source": "21",
+      "artist": "Adele",
+      "targetBpm": 68,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_slow_ballad_16",
+      "sectionHint": "Ballad Feel",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_031",
+      "title": "Thinking Out Loud",
+      "source": "x (Multiply)",
+      "artist": "Ed Sheeran",
+      "targetBpm": 79,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_slow_ballad_16",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "intermediate",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_032",
+      "title": "Photograph",
+      "source": "x (Multiply)",
+      "artist": "Ed Sheeran",
+      "targetBpm": 108,
+      "halfTimeBpm": 54,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_a",
+      "sectionHint": "Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_033",
+      "title": "Yellow",
+      "source": "Parachutes",
+      "artist": "Coldplay",
+      "targetBpm": 87,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_a",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "intermediate",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_034",
+      "title": "Stay With Me",
+      "source": "In the Lonely Hour",
+      "artist": "Sam Smith",
+      "targetBpm": 84,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_b",
+      "sectionHint": "Main Groove",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_035",
+      "title": "Chasing Cars",
+      "source": "Eyes Open",
+      "artist": "Snow Patrol",
+      "targetBpm": 104,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_b",
+      "sectionHint": "Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_036",
+      "title": "Ho Hey",
+      "source": "The Lumineers",
+      "artist": "The Lumineers",
+      "targetBpm": 80,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_c",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_037",
+      "title": "Free Fallin'",
+      "source": "Full Moon Fever",
+      "artist": "Tom Petty",
+      "targetBpm": 84,
+      "halfTimeBpm": null,
+      "timeSignature": "4/4",
+      "patternId": "builtin_syncopated_c",
+      "sectionHint": "Main Progression",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_038",
+      "title": "Piano Man",
+      "source": "Piano Man",
+      "artist": "Billy Joel",
+      "targetBpm": 178,
+      "halfTimeBpm": 89,
+      "timeSignature": "3/4",
+      "patternId": "builtin_waltz_34",
+      "sectionHint": "Waltz Groove",
+      "difficulty": "intermediate",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_039",
+      "title": "Are You Lonesome Tonight?",
+      "source": "Single",
+      "artist": "Elvis Presley",
+      "targetBpm": 100,
+      "halfTimeBpm": null,
+      "timeSignature": "3/4",
+      "patternId": "builtin_waltz_34",
+      "sectionHint": "Waltz Groove",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_040",
+      "title": "Lover",
+      "source": "Lover",
+      "artist": "Taylor Swift",
+      "targetBpm": 69,
+      "halfTimeBpm": null,
+      "timeSignature": "3/4",
+      "patternId": "builtin_waltz_34",
+      "sectionHint": "Slow Waltz",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_041",
+      "title": "Perfect",
+      "source": "÷ (Divide)",
+      "artist": "Ed Sheeran",
+      "targetBpm": 95,
+      "halfTimeBpm": null,
+      "timeSignature": "6/8",
+      "patternId": "builtin_rolling_ballad_68",
+      "sectionHint": "Verse / Chorus",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_042",
+      "title": "Hallelujah",
+      "source": "Various Positions",
+      "artist": "Leonard Cohen",
+      "targetBpm": 56,
+      "halfTimeBpm": null,
+      "timeSignature": "6/8",
+      "patternId": "builtin_rolling_ballad_68",
+      "sectionHint": "Rolling 6/8",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_043",
+      "title": "Nothing Else Matters",
+      "source": "Metallica",
+      "artist": "Metallica",
+      "targetBpm": 142,
+      "halfTimeBpm": 71,
+      "timeSignature": "6/8",
+      "patternId": "builtin_rolling_ballad_68",
+      "sectionHint": "Chorus",
+      "difficulty": "intermediate",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_044",
+      "title": "Can't Help Falling in Love",
+      "source": "Blue Hawaii",
+      "artist": "Elvis Presley",
+      "targetBpm": 100,
+      "halfTimeBpm": null,
+      "timeSignature": "6/8",
+      "patternId": "builtin_rolling_ballad_68",
+      "sectionHint": "Rolling 6/8",
+      "difficulty": "beginner",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_045",
+      "title": "Gravity",
+      "source": "Continuum",
+      "artist": "John Mayer",
+      "targetBpm": 124,
+      "halfTimeBpm": 62,
+      "timeSignature": "6/8",
+      "patternId": "builtin_rolling_ballad_68",
+      "sectionHint": "Slow 6/8 Groove",
+      "difficulty": "intermediate",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    },
+    {
+      "id": "en_046",
+      "title": "Take Five",
+      "source": "Time Out",
+      "artist": "The Dave Brubeck Quartet",
+      "targetBpm": 174,
+      "halfTimeBpm": 87,
+      "timeSignature": "5/4",
+      "patternId": "builtin_jazz_prog_54_32",
+      "sectionHint": "Main 3+2 Groove",
+      "difficulty": "intermediate",
+      "regionTags": [
+        "en",
+        "global"
+      ],
+      "bpmSource": "curatedUnverified",
+      "bpmStatus": "unverified",
+      "reviewNote": null
+    }
+  ]
+}

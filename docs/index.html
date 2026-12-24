@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pickstroke — Open-Source Guitar Practice Companion</title>
+  <meta name="description" content="Free, open-source Android guitar practice app with a sample-accurate metronome, speed trainer, 42-pattern strumming & Indian Taal visualizer, scale highway, chromatic tuner, and local chord sheets.">
+  <link rel="icon" type="image/png" href="app-icon.png">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0A0C0F;
+      --surface: #13171D;
+      --surface-2: #191F28;
+      --border: #242A35;
+      --text: #F3F4F6;
+      --muted: #9CA3AF;
+      --amber: #FFB020;
+      --amber-hover: #FFC14D;
+      --emerald: #00E676;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 36px 20px 56px;
+    }
+    header.hero {
+      text-align: center;
+      padding: 28px 20px 36px;
+      background: radial-gradient(circle at top, rgba(255, 176, 32, 0.12), transparent 60%), var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      margin-bottom: 32px;
+    }
+    .logo {
+      width: 92px;
+      height: 92px;
+      border-radius: 22px;
+      box-shadow: 0 12px 32px rgba(255, 176, 32, 0.2);
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2.35rem;
+      letter-spacing: -0.02em;
+    }
+    .brand-accent {
+      color: var(--amber);
+    }
+    .tagline {
+      max-width: 640px;
+      margin: 0 auto 18px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .pill {
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .pill.emerald {
+      color: var(--emerald);
+      border-color: rgba(0, 230, 118, 0.35);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-weight: 800;
+      text-decoration: none;
+      font-size: 0.96rem;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+    .btn-primary {
+      background-color: var(--amber);
+      color: #1A1100;
+    }
+    .btn-primary:hover {
+      background-color: var(--amber-hover);
+    }
+    .btn-secondary {
+      background-color: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover {
+      border-color: var(--amber);
+    }
+    section {
+      margin-bottom: 36px;
+    }
+    h2 {
+      font-size: 1.45rem;
+      color: var(--amber);
+      margin: 0 0 14px;
+    }
+    h3 {
+      margin: 0 0 6px;
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    .video-wrap {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: #000;
+    }
+    .video-wrap iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .video-note {
+      margin: 10px 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-align: center;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .feature-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .gallery-portrait {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .gallery-landscape {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+    }
+    figure.shot {
+      margin: 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px;
+      text-align: center;
+    }
+    figure.shot img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      display: block;
+    }
+    figure.shot figcaption {
+      margin-top: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .legal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    a.link {
+      color: var(--emerald);
+      text-decoration: none;
+    }
+    a.link:hover {
+      text-decoration: underline;
+    }
+    code {
+      background: var(--bg);
+      padding: 2px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      font-size: 0.86em;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+
+    <header class="hero">
+      <img class="logo" src="app-icon.png" alt="Pickstroke app icon">
+      <h1>Pick<span class="brand-accent">stroke</span></h1>
+      <p class="tagline">
+        A free, open-source Android guitar practice app built for real-world music stands &mdash;
+        combining a sample-accurate metronome, speed trainer, strumming &amp; Indian Taal visualizer,
+        scale highway, song chord sheets, and chromatic tuner.
+      </p>
+      <div class="pills">
+        <span class="pill emerald">Free &amp; Open-Source (GPL-3.0)</span>
+        <span class="pill">No Ads &middot; No Analytics</span>
+        <span class="pill">Android 7.0+ (API 24)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/itsabinash/PickStroke/releases/latest" target="_blank" rel="noopener">
+          Download Latest APK
+        </a>
+        <a class="btn btn-secondary" href="https://github.com/itsabinash/PickStroke" target="_blank" rel="noopener">
+          View Source on GitHub
+        </a>
+      </div>
+    </header>
+
+    <section id="demo">
+      <h2>Feature Preview</h2>
+      <div class="card">
+        <div class="video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/jWhmxfOpUa8"
+            title="Pickstroke Feature Preview"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <p class="video-note">
+          Prefer watching on YouTube? <a class="link" href="https://youtu.be/jWhmxfOpUa8" target="_blank" rel="noopener">Open Feature Preview (youtu.be/jWhmxfOpUa8)</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2>Built for Guitarists</h2>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>Metronome &amp; Speed Trainer</h3>
+          <p>Low-latency <code>flutter_soloud</code> audio with <code>Stopwatch</code> scheduling, <code>4/4</code>&ndash;<code>10/8</code> meters, subdivisions, tap tempo, Beat-1 flash, and barline-synced BPM ramping.</p>
+        </div>
+        <div class="feature-card">
+          <h3>42 Strumming &amp; Taal Patterns</h3>
+          <p>Color-coded downstrokes, upstrokes, and mutes synced live to the beat, including Hindustani Taals (Keherwa, Dadra, Rupak, Jhaptaal) and a custom pattern editor.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Scale &amp; Thaat Highway</h3>
+          <p>17 scales including all 10 Hindustani Thaats across 12 keys with degree-aware pitch spelling, landscape fret highway, <code>10%&ndash;125%</code> slow-motion speed, and round-end auto-ramp.</p>
+        </div>
+        <div class="feature-card">
+          <h3>10 / 20 / 30-Min Session Builder</h3>
+          <p>Guided daily plans pairing finger-independence warm-up drills with tiered scale blocks, optional 30-second reset breaks, pin/swap controls, and resume support.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Song Finder &amp; Chord Sheets</h3>
+          <p>149 bundled English &amp; Hindi song presets plus online tempo lookup, transposable lyrics/chords, Capo adjustment, and BPM-synced auto-scroll.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Chromatic Guitar Tuner</h3>
+          <p>Real-time on-device YIN pitch detection (<code>68&ndash;1000 Hz</code>) with cents accuracy needle, Standard &amp; Drop D presets, and reference tones.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots">
+      <h2>Screenshots</h2>
+      <div class="gallery-portrait">
+        <figure class="shot">
+          <img src="screenshots/continuous-mode.jpeg" alt="Pickstroke Continuous Metronome and Strumming Visualizer" loading="lazy">
+          <figcaption>Continuous Mode &amp; Strum Guide</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="screenshots/speed-mode.jpeg" alt="Pickstroke Speed Trainer Mode" loading="lazy">
+          <figcaption>Multi-Step Speed Trainer</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="screenshots/quick-presets.jpeg" alt="Pickstroke Quick Presets Sheet" loading="lazy">
+          <figcaption>Quick Song &amp; Routine Presets</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="screenshots/scale-mode.jpeg" alt="Pickstroke Scale and Thaat Hub" loading="lazy">
+          <figcaption>17 Scales &amp; 10 Thaats</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="screenshots/daily-session-builder.jpeg" alt="Pickstroke Daily Session Builder Preview" loading="lazy">
+          <figcaption>Daily Session Builder</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="screenshots/song-search.jpeg" alt="Pickstroke Song Finder" loading="lazy">
+          <figcaption>Song Finder &amp; Presets</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="screenshots/tuner.jpeg" alt="Pickstroke Chromatic Guitar Tuner" loading="lazy">
+          <figcaption>Chromatic Tuner</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="screenshots/tuner-permission.jpeg" alt="Pickstroke requests microphone permission only for the Tuner" loading="lazy">
+          <figcaption>Mic Asked Only for Tuner</figcaption>
+        </figure>
+      </div>
+
+      <div class="gallery-landscape">
+        <figure class="shot">
+          <img src="screenshots/scale-practice-landscape.jpeg" alt="Pickstroke Landscape Scale Practice Highway" loading="lazy">
+          <figcaption>Landscape Scale Highway</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="screenshots/landscape-controls.jpeg" alt="Pickstroke Landscape Practice Controls" loading="lazy">
+          <figcaption>In-Practice Settings &amp; Controls</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="legal-grid">
+      <div class="card" id="privacy">
+        <h2>Privacy Policy</h2>
+        <p>
+          Pickstroke is free, open-source software with <strong>no ads</strong>, <strong>no analytics</strong>,
+          <strong>no tracking</strong>, and <strong>no user accounts</strong>.
+        </p>
+        <h3>Microphone (<code>RECORD_AUDIO</code>)</h3>
+        <p>
+          Requested only when you use the chromatic tuner. Audio is processed strictly on-device in real time
+          and is never recorded, stored, or transmitted.
+        </p>
+        <h3>Local Storage &amp; Network</h3>
+        <p style="margin-bottom: 0;">
+          Custom presets, strumming patterns, daily session history, and pasted chord sheets stay locally on your device.
+          <code>INTERNET</code> is used only when you actively search for song metadata or open a web chord search.
+        </p>
+      </div>
+
+      <div class="card" id="terms">
+        <h2>License &amp; Terms</h2>
+        <p>
+          Pickstroke is released under the <strong>GNU General Public License v3.0 (GPL-3.0)</strong> and provided
+          &ldquo;as is&rdquo; without warranty.
+        </p>
+        <p style="margin-bottom: 0;">
+          User-imported chord sheets remain strictly local for personal practice.
+          Tempo &amp; key metadata is attributed to <a class="link" href="https://getsongbpm.com" target="_blank" rel="noopener">GetSongBPM.com</a>.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      Pickstroke &mdash; Free &amp; Open-Source Guitar Practice Companion &middot;
+      <a class="link" href="https://github.com/itsabinash/PickStroke" target="_blank" rel="noopener">GitHub</a> &middot;
+      <a class="link" href="https://github.com/itsabinash/PickStroke/releases/latest" target="_blank" rel="noopener">Releases</a>
+    </footer>
+
+  </main>
+</body>
+</html>
